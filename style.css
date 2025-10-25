@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #C6dbef;
+  color: #333;
+}
+
+header {
+  background-color: #09519c;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.main-img {
+  width: 400px;
+  max-width: 600px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.gallery img {
+  width: 250px;
+  height: 160px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+footer {
+  background-color: #08519c;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+.home, .anime, .gallery, .contact, .quotes{
+  text-decoration: none;
+  color: black;
+  padding-bottom: 10px;
+  display: inline;
+  margin: 5px;
+
+}
+.quote, .index, .image, .contact, .about{
+  text-align: center;
+  font-size: 15px;
+}
+.gal, .explore{
+  text-decoration: none;
+  color: #08519c;
+  font-size: 20px;
+  padding: 10px;
+  border: 1px solid #08519c;
+  border-radius: 10px;
+}
+.gal:hover, .explore:hover{
+  color: white;
+  background-color: #08519c;
+}
